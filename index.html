@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700;900&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Particles Background -->
+    <div id="particles-container"></div>
+
+    <!-- Audio Element (optional) -->
+    <audio id="bgMusic" loop>
+        <source src="music/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Section 1: Intro Screen -->
+    <section id="intro" class="section active">
+        <div class="content-wrapper">
+            <div class="intro-content">
+                <h1 class="main-title">
+                    <span class="line">Hey My Love</span>
+                    <span class="heart-icon">❤️</span>
+                </h1>
+                <p class="subtitle">I made something special for you</p>
+                <button class="cta-button" id="startBtn">
+                    <span class="button-text">Start the Surprise</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Section 2: Birthday Celebration -->
+    <section id="birthday" class="section">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="content-wrapper">
+            <div class="birthday-content">
+                <h2 class="section-title glow-text">Happy Birthday My Love 🎂</h2>
+                <p class="emotional-text">
+                    Today is your special day, and I wanted to make sure you feel as amazing as you make me feel every single day. 
+                    You bring so much joy, love, and light into my life.
+                </p>
+                <div class="floating-balloons">
+                    <div class="balloon" style="--delay: 0s; --duration: 4s;">🎈</div>
+                    <div class="balloon" style="--delay: 0.5s; --duration: 5s;">🎈</div>
+                    <div class="balloon" style="--delay: 1s; --duration: 4.5s;">🎈</div>
+                    <div class="balloon" style="--delay: 1.5s; --duration: 5.5s;">🎈</div>
+                    <div class="balloon" style="--delay: 2s; --duration: 4.8s;">🎈</div>
+                </div>
+                <button class="cta-button" id="continueBtn">
+                    <span class="button-text">Wait… There's More</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Valentine Reveal -->
+    <section id="valentine" class="section">
+        <div id="hearts-container"></div>
+        <div class="content-wrapper">
+            <div class="valentine-content">
+                <div class="typing-container">
+                    <p class="typing-text" id="typingText"></p>
+                </div>
+                <button class="cta-button valentine-btn" id="heartBtn">
+                    <span class="button-text">Open My Heart</span>
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Memories Gallery -->
+    <section id="memories" class="section">
+        <div class="content-wrapper">
+            <h2 class="section-title">Our Beautiful Moments</h2>
+            <div class="gallery-grid">
+                <div class="photo-card" data-memory="1">
+                    <div class="photo-frame">
+                        <img src="images/photo1.jpeg" alt="Memory 1">
+                        <div class="photo-caption">Memory 1</div>
+                    </div>
+                </div>
+                <div class="photo-card" data-memory="2">
+                    <div class="photo-frame">
+                        <img src="images/photo2.jpeg" alt="Memory 2">
+                        <div class="photo-caption">Memory 2</div>
+                    </div>
+                </div>
+                <div class="photo-card" data-memory="3">
+                    <div class="photo-frame">
+                        <img src="images/photo3.jpeg" alt="Memory 3">
+                        <div class="photo-caption">Memory 3</div>
+                    </div>
+                </div>
+                <div class="photo-card" data-memory="4">
+                    <div class="photo-frame">
+                        <img src="images/photo4.jpeg" alt="Memory 4">
+                        <div class="photo-caption">Memory 4</div>
+                    </div>
+                </div>
+                <div class="photo-card" data-memory="5">
+                    <div class="photo-frame">
+                        <img src="images/photo5.jpeg" alt="Memory 5">
+                        <div class="photo-caption">Memory 5</div>
+                    </div>
+                </div>
+                <div class="photo-card" data-memory="6">
+                    <div class="photo-frame">
+                        <img src="images/photo6.jpeg" alt="Memory 6">
+                        <div class="photo-caption">Memory 6</div>
+                    </div>
+                </div>
+            </div>
+            <button class="cta-button" id="finalBtn">
+                <span class="button-text">One More Thing...</span>
+                <span class="button-glow"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Section 5: Final Love Letter -->
+    <section id="final" class="section">
+        <div class="fireworks-container" id="fireworks"></div>
+        <div class="content-wrapper">
+            <div class="letter-content">
+                <div class="letter-header">
+                    <div class="heart-pulse">💖</div>
+                </div>
+                <div class="letter-body">
+                    <p class="letter-text typing-effect" id="finalLetter"></p>
+                </div>
+                <div class="letter-footer">
+                    <p class="signature">Forever Yours ❤️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
